@@ -1,0 +1,49 @@
+##3D Scene Project Reflection
+##How do I approach designing software?
+When designing software, I begin by identifying the core objective and breaking it down into smaller functional components. For this 3D scene project, I analyzed 
+the 2D reference image and determined which primitive shapes could represent each object. I focused on keeping the design low-polygon and efficient while 
+maintaining visual clarity. I prioritize planning structure before coding so that the design supports scalability and maintainability.
+
+##What new design skills did I develop?
+This project strengthened my ability to think spatially and translate 2D concepts into 3D representations. I developed a deeper understanding of transformations, 
+object composition, lighting models, and texture mapping. Working with the Phong shading model improved my understanding of how lighting components—ambient, 
+diffuse, and specular—work together to create depth and realism.
+
+##What design process did I follow?
+I followed an iterative process across milestones. I first created basic shapes, then added interactivity, followed by textures and lighting. Each milestone
+built upon the previous one. I tested frequently to ensure functionality remained intact before adding new features.
+
+##How can these design tactics be applied in future work?
+The structured approach I used—building incrementally and testing frequently—can be applied to any software development project. Breaking complex systems into
+modular components improves maintainability and reduces debugging complexity.
+
+##Development Reflection
+##How do I approach developing programs?
+I approach development by focusing on modularity and logical flow. I ensure that each function has a clear responsibility and that program execution remains
+organized. I prioritize code readability and maintain industry-standard formatting.
+
+##What new development strategies did I use?
+I implemented camera navigation, object transformations, texture mapping, and multiple light sources. I learned how to structure rendering logic separately from 
+setup logic, which improved clarity and organization.
+
+##How did iteration factor into development?
+Iteration was critical. Each milestone required refinement of previous work. I frequently tested builds after small changes to prevent large-scale errors 
+and ensure stability.
+
+##How has my approach evolved?
+At the beginning of the course, I focused primarily on getting code to compile. By the end, I became more deliberate about structure, efficiency, and visual 
+polish. I now think more critically about architecture and modular design before implementing features.
+
+##Professional and Academic Growth
+##How can computer science help me reach my goals?
+Computer science provides problem-solving frameworks and technical tools that can be applied across industries. It strengthens analytical thinking and structured 
+reasoning, both of which are essential in technical roles.
+
+##How do computational graphics support my educational pathway?
+Computational graphics deepened my understanding of mathematical modeling, coordinate systems, and rendering systems. These skills reinforce core computer 
+science principles such as algorithms, linear algebra, and systems design.
+
+##How do computational graphics support my professional pathway?
+The skills gained in 3D modeling, interactivity, and rendering logic are directly applicable to industries such as game development, simulation, data 
+visualization, and user interface design. Understanding graphics pipelines and real-time rendering expands my capability to work on interactive and visual
+systems in professional environments.
